@@ -9,3 +9,9 @@
 ```bash
 dsh plugin add github:uckkk/dsh-heater-trouble
 ```
+
+## 安装
+
+```bash
+dsh plugin add github:uckkk/dsh-heater-trouble
+```
